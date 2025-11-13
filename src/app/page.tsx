@@ -64,7 +64,7 @@ export default function PortalTutor() {
 
   const handleOpenWebApp = () => {
     // Ganti dengan URL web app yang sebenarnya
-    window.open('https://script.google.com/macros/s/AKfycbwOhLduvxRepreRPKZGoOQ_v8Hm3tv2xYdRbM0XW7Mg2JG9TfKvoBY8CuLtqJXdNE4m/exec', '_blank')
+    window.location.href="https://script.google.com/macros/s/AKfycbwOhLduvxRepreRPKZGoOQ_v8Hm3tv2xYdRbM0XW7Mg2JG9TfKvoBY8CuLtqJXdNE4m/exec";
   }
 
   const handleRichContent = () => {
